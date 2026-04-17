@@ -1,0 +1,7 @@
+com\loja\lojaAtv\model\LojaBean.class
+com\loja\lojaAtv\repository\LojaDAO.class
+com\loja\lojaAtv\LojaAtvApplication.class
+com\loja\lojaAtv\service\LojaService.class
+LojaService.class
+com\loja\lojaAtv\repository\Conexao.class
+com\loja\lojaAtv\controller\LojaController.class
